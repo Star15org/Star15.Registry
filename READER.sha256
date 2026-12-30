@@ -1,0 +1,5 @@
+e32be82b185399ace0f2f954751920bdb632170841acec3361b442c5f9a94337  docs/NUMERIC_UNIVERSE.md
+eb93f306cad8fd6a2861c3655e4177c6eab1aac672500f7b628a4d4e0bd145b7  tools/epoch-hash.sh
+969da49af88857f076771115b663cad90881c516fa12e98744ec1b4732c407b7  tools/numeric-id.sh
+f01e6930b659585c9e6c9932c02a6cd3e6e423fbcf0b017114af2c23dddc97db  tools/user/verify-daily.sh
+e4e280a6137efe9c5a123432ceecebb8d384d8d826ffc96661e803b955b32711  tools/user/verify-genesis.sh
